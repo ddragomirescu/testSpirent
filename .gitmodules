@@ -1,0 +1,3 @@
+[submodule "Landslide-5GC"]
+	path = Landslide-5GC
+	url = https://github.com/Spirent/Landslide-5GC.git
